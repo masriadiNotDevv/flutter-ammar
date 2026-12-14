@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PinjamPustaka</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+<link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+<section id="login">
+  <form id="loginForm" class="box">
+    <h1><i class="fa-solid fa-book-open-reader"></i> PinjamPustaka</h1>
+    <p>Masuk untuk meminjam buku.</p>
+    <label>Username <input id="username" required autocomplete="username"></label>
+    <label>Password <input id="password" type="password" required autocomplete="current-password"></label>
+    <button class="btn">Masuk</button>
+    <div class="row">
+      <button type="button" class="btn alt" data-demo="user"><i class="fa-solid fa-user"></i> Demo user</button>
+      <button type="button" class="btn alt" data-demo="admin"><i class="fa-solid fa-user-shield"></i> Demo admin</button>
+    </div>
+  </form>
+</section>
+
+<div id="app" hidden>
+  <header>
+    <a class="brand" href="#home"><i class="fa-solid fa-book-open-reader"></i> PinjamPustaka</a>
+    <nav id="nav"></nav>
+    <div class="tools">
+      <button id="theme" aria-label="Ganti tema"><i class="fa-solid fa-moon"></i></button>
+      <button id="logout" aria-label="Keluar"><i class="fa-solid fa-right-from-bracket"></i></button>
+    </div>
+  </header>
+  <main id="view"></main>
+</div>
+
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
+</html>
